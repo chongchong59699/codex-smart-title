@@ -1,0 +1,25 @@
+name: Bug 报告
+description: 安装、命名、协议或侧栏显示问题
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: 请先阅读故障排查。不要上传完整对话、令牌、账号配置或未脱敏日志。
+  - type: textarea
+    id: environment
+    attributes:
+      label: 环境
+      description: 操作系统、Python、Node.js、Codex Desktop / CLI 版本
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: 复现步骤与预期 / 实际行为
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: 脱敏证据
+      description: 事件名称、channel、desktop_bridge_available 与错误摘要即可；请替换真实标题、路径和对话 ID。

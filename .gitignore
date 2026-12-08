@@ -1,0 +1,53 @@
+# Local project notes; explicitly keep public documentation.
+*.md
+!README.md
+!CHANGELOG.md
+!CONTRIBUTING.md
+!SECURITY.md
+!docs/**/*.md
+
+# Personal editor and agent settings.
+.idea/
+.vscode/
+.codex/
+.agents/
+.claude/
+*.bak
+
+# Runtime state, credentials and local configuration.
+/config.json
+/hooks.json
+var/
+*.lock
+*.log
+*.jsonl
+*.sqlite
+*.sqlite-*
+.env
+.env.*
+*credentials*.json
+
+# Python caches and environments.
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Dependencies and generated release artifacts.
+node_modules/
+dist/
+build/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.jar
+*.war
+
+# Operating system files.
+.DS_Store
+Thumbs.db

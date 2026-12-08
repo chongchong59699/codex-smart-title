@@ -1,0 +1,30 @@
+{
+  "hooks": {
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 -B \"C:\\Users\\YOUR_USER\\.codex\\smart-title\\hooks\\on-stop.py\"",
+            "commandWindows": "py -3 -B \"C:\\Users\\YOUR_USER\\.codex\\smart-title\\hooks\\on-stop.py\"",
+            "timeout": 2,
+            "statusMessage": "codex-smart-title"
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "py -3 -B \"C:\\Users\\YOUR_USER\\.codex\\smart-title\\hooks\\on-stop.py\"",
+            "commandWindows": "py -3 -B \"C:\\Users\\YOUR_USER\\.codex\\smart-title\\hooks\\on-stop.py\"",
+            "timeout": 15,
+            "statusMessage": "codex-smart-title"
+          }
+        ]
+      }
+    ]
+  }
+}
