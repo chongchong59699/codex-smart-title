@@ -35,6 +35,18 @@ Automatically maintain concise Chinese Codex chat titles and task status.
 
 ## 安装
 
+### 方式一：一句话让 Codex 自动安装（推荐）
+
+直接复制下面这段话发给你的 Codex（桌面端或 CLI 均可）：
+
+```text
+请帮我安装 codex-smart-title：从 https://github.com/chongchong59699/codex-smart-title.git 克隆代码到本地临时目录，先运行 `py -3 scripts/install.py --dry-run`（macOS/Linux 用 `python3`）查看安装计划，确认无误后执行 `py -3 scripts/install.py` 完成安装，并在结束后告诉我下一步如何在 Codex 中重载并信任 Hook。
+```
+
+> 安装完成后，请在 Codex 的 Hook 设置中重新加载并审核、信任新注册的 `UserPromptSubmit` 和 `Stop`（或重开客户端加载配置）。安装脚本不会替你自动授予信任。
+
+### 方式二：命令行安装
+
 下载源码或解压发布包，在项目根目录使用 PowerShell 7 执行：
 
 ```powershell
