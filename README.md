@@ -1,5 +1,8 @@
 # codex-smart-title
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-27855B?style=flat-square)](LICENSE)
+[![LINUX DO](https://img.shields.io/badge/Community-LINUX_DO-2563EB?style=flat-square)](https://linux.do/)
+
 Automatically maintain concise Chinese Codex chat titles and task status.
 
 一个社区维护的 Codex 自动标题 Hook：根据每轮对话内容维护中文标题与任务进度，方便在侧栏识别正在处理的工作。本项目不是 OpenAI 官方项目。
@@ -154,6 +157,10 @@ LICENSE                   MIT 许可证
 ```
 
 提交与发布步骤见 [CONTRIBUTING.md](CONTRIBUTING.md) 和 [docs/PUBLISHING.md](docs/PUBLISHING.md)。
+
+## 社区
+
+本项目已在 [LINUX DO](https://linux.do/) 社区分享与交流，欢迎各位佬友提 Issue / PR 一起完善。
 
 ## 许可证
 
